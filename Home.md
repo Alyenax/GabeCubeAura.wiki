@@ -1,6 +1,6 @@
 # GabeCubeAura user guide
 
-This guide covers **GabeCubeAura 1.5.0**. Its plugin package is not yet released; the current public download is 1.4.0. Read [what's new in this version](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.5.0) and the [component licences](https://github.com/Alyenax/GabeCubeAura/wiki/Licensing).
+This guide covers **GabeCubeAura 1.5.0**, available from [Releases](https://github.com/Alyenax/GabeCubeAura/releases/tag/v1.5.0). Read [what's new in this version](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.5.0) and the [component licences](https://github.com/Alyenax/GabeCubeAura/wiki/Licensing).
 
 GabeCubeAura controls the Steam Machine's light bar using game colours, performance readings, controller batteries, weather and Steam event signals. The optional JSAUX Pixel Matrix Faceplate adds artwork, animations and Dashboard information.
 
