@@ -38,6 +38,12 @@ Downloads, launches, alerts and countdowns can temporarily replace a sync displa
 
 ![Picture colours extend onto the native light bar.](https://raw.githubusercontent.com/Alyenax/GabeCubeAura/main/docs/media/public/strip-screen-sync.gif)
 
+### Slow Prism
+
+![Slow Prism with a magnified light-bar detail. Silent generated playback.](https://raw.githubusercontent.com/Alyenax/GabeCubeAura/main/docs/media/public/strip-audio-sync-prism.gif)
+
+The inset enlarges the same light-bar colours to make their changing width easier to see. This silent software illustration uses generated playback and a custom cyan/pink/amber palette.
+
 ### Ten Audio Sync patterns
 
 ![Ten Audio Sync patterns driven by the same illustrative audio signal. Silent preview.](https://raw.githubusercontent.com/Alyenax/GabeCubeAura/main/docs/media/public/strip-audio-patterns.gif)
