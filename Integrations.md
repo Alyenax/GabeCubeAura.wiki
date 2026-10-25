@@ -14,7 +14,7 @@ Opening GabeCubeAura does not enable microphone listening. Personal timers also 
 
 ## Decky-Animated-Screensaver
 
-**Decky Animated Screensaver (DAS)** is installed and configured separately; use a compatible version for shared Faceplate output. It creates game-artwork screensaver collections for your television or Steam Deck display. It can add coordinated JSAUX output through GabeCubeAura; television playback works on its own.
+**[Decky Animated Screensaver (DAS)](https://github.com/Alyenax/Decky-Animated-Screensaver)** is installed and configured separately; use a compatible version for shared Faceplate output. It creates game-artwork screensaver collections for your television or Steam Deck display. It can add coordinated JSAUX output through GabeCubeAura; television playback works on its own.
 
 In DAS, enable **Settings → Faceplate JSAUX → Show collection on Faceplate JSAUX**. Choose **Create my screensaver** or **Update my collection** in **My collection**, then select the installed screensaver in Steam. See [Screensavers and collections](https://github.com/Alyenax/GabeCubeAura/wiki/Screensavers-and-Collections).
 

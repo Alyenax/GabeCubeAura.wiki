@@ -1,6 +1,6 @@
 # Screensavers and collections
 
-Use **Decky Animated Screensaver (DAS)** to choose game artwork and create a screensaver collection in Decky. GabeCubeAura adds optional JSAUX Faceplate output while keeping your normal Home and game displays ready to return. Television playback works without GabeCubeAura or a Faceplate.
+Use **[Decky Animated Screensaver (DAS)](https://github.com/Alyenax/Decky-Animated-Screensaver)** to choose game artwork and create a screensaver collection in Decky. GabeCubeAura adds optional JSAUX Faceplate output while keeping your normal Home and game displays ready to return. Television playback works without GabeCubeAura or a Faceplate.
 
 ![Illustrated DAS screensaver on a television with a matching JSAUX Faceplate animation](https://raw.githubusercontent.com/Alyenax/GabeCubeAura/main/docs/media/public/das-tv-faceplate.gif?v=extension-1)
 

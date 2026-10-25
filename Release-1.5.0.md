@@ -15,7 +15,7 @@ Existing light-bar setups remain available after upgrading. A detected, unconfig
 | Dashboards | Artwork or weather backgrounds with configurable weather, controllers, session, playtime and achievement information. The custom clock stays off by default. |
 | Steam Players City | Day and night cities selected by the current game's Steam player count, with weather, traffic and small planted areas. Choose an exact US-formatted count such as 48,213, combined information or a Dashboard row without a count. |
 | Light bar and settings | Live light-bar previews, separate day/night weather choices, native Decky controls and configuration export/import. |
-| Optional integrations | Animated screensaver collections through the separate Animated Screensaver plugin (DAS). Voice commands belong to the separate DVA plugin; GCA supplies their optional display output. |
+| Optional integrations | Animated screensaver collections through the separate [Animated Screensaver plugin (DAS)](https://github.com/Alyenax/Decky-Animated-Screensaver). Voice commands belong to the separate DVA plugin; GCA supplies their optional display output. |
 | Licensing | GCA code, including the Faceplate engine and UI: GPL-3.0-only. Identified original Faceplate graphical resources: CC BY-NC-SA 4.0. Third-party material and user imports keep their own rights. |
 
 See the [changelog](https://github.com/Alyenax/GabeCubeAura/blob/main/CHANGELOG.md) for the full changes and [licensing page](https://github.com/Alyenax/GabeCubeAura/wiki/Licensing) for the component scope.

@@ -41,6 +41,6 @@ Settings-only reset keeps your library and access keys. It does not erase the ph
 
 Use Decky's plugin settings to uninstall GabeCubeAura. If you also want to erase its saved content, use the complete reset before uninstalling.
 
-DVA and DAS are separate plugins with their own data. Removing GabeCubeAura does not remove their libraries or settings, although their optional GCA lighting/Faceplate output will no longer be available.
+DVA and [DAS](https://github.com/Alyenax/Decky-Animated-Screensaver) are separate plugins with their own data. Removing GabeCubeAura does not remove their libraries or settings, although their optional GCA lighting/Faceplate output will no longer be available.
 
 For an upgrade problem, try [Updates and recovery](https://github.com/Alyenax/GabeCubeAura/wiki/Updates-and-Recovery) before erasing anything.

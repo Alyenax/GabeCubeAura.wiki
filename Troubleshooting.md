@@ -56,7 +56,7 @@ Steam measurements refresh more often than the displayed City. After its initial
 
 ## Voice or screensaver settings are elsewhere
 
-Use **DVA** for voice, microphone and assistant choices. Use a compatible **DAS** version for animated screensavers and collections. See [Integrations](https://github.com/Alyenax/GabeCubeAura/wiki/Integrations).
+Use **DVA** for voice, microphone and assistant choices. Use a compatible **[DAS](https://github.com/Alyenax/Decky-Animated-Screensaver)** version for animated screensavers and collections. See [Integrations](https://github.com/Alyenax/GabeCubeAura/wiki/Integrations).
 
 ## An update failed
 
