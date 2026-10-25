@@ -2,7 +2,7 @@
 
 GabeCubeAura is designed for the official Steam Machine's 17-pixel light bar, running SteamOS with Decky Loader. The optional JSAUX Pixel Matrix Faceplate adds a second display. You do not need a Faceplate to use the light-bar features.
 
-The current public download is **GabeCubeAura 1.4.0**, available from [Releases](https://github.com/Alyenax/GabeCubeAura/releases/tag/v1.4.0). The **1.5.0** package is not yet released. This guide describes its setup and Faceplate features; see [what’s new in 1.5.0](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.5.0).
+Download **GabeCubeAura 1.5.0** from [Releases](https://github.com/Alyenax/GabeCubeAura/releases/tag/v1.5.0). See [what’s new in 1.5.0](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.5.0).
 
 ## What you need
 

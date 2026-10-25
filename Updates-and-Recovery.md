@@ -2,7 +2,7 @@
 
 Open **Settings → Updates** to check for a new version, review its changes and install it. Opening the page does not download or install an update by itself.
 
-**Current public version: 1.4.0.** The 1.5.0 package is not yet released. Read [what’s new in 1.5.0](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.5.0); the controls below describe that version.
+**Current public version: 1.5.0.** Read [what’s new in 1.5.0](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.5.0); the controls below describe that version.
 
 ## Update manually
 

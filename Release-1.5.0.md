@@ -2,7 +2,7 @@
 
 Version 1.5.0 brings the optional JSAUX Pixel Matrix Faceplate to GabeCubeAura, with prepared artwork, Dashboards and Steam Players City. The Steam Machine’s native light bar continues to work on its own.
 
-**Documentation published ahead of the plugin package.** No 1.5.0 release is available yet. [Current public download · 1.4.0](https://github.com/Alyenax/GabeCubeAura/releases/tag/v1.4.0) · [Changelog](https://github.com/Alyenax/GabeCubeAura/blob/main/CHANGELOG.md)
+[Download 1.5.0](https://github.com/Alyenax/GabeCubeAura/releases/tag/v1.5.0) · [Changelog](https://github.com/Alyenax/GabeCubeAura/blob/main/CHANGELOG.md)
 
 ## What changes from 1.4.0
 
@@ -22,7 +22,7 @@ See the [changelog](https://github.com/Alyenax/GabeCubeAura/blob/main/CHANGELOG.
 
 ## Installation and updates
 
-When the 1.5.0 package is published, install it through [GitHub Releases](https://github.com/Alyenax/GabeCubeAura/releases) or GabeCubeAura’s update screen. Follow [Installation](https://github.com/Alyenax/GabeCubeAura/wiki/Installation) or [Updates and recovery](https://github.com/Alyenax/GabeCubeAura/wiki/Updates-and-Recovery). Export your settings before upgrading. GCA is not distributed through the Decky Plugin Store.
+Install the 1.5.0 package through [GitHub Releases](https://github.com/Alyenax/GabeCubeAura/releases) or GabeCubeAura’s update screen. Follow [Installation](https://github.com/Alyenax/GabeCubeAura/wiki/Installation) or [Updates and recovery](https://github.com/Alyenax/GabeCubeAura/wiki/Updates-and-Recovery). Export your settings before upgrading. GCA is not distributed through the Decky Plugin Store.
 
 ## Preview images
 

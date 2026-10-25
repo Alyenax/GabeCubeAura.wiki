@@ -16,6 +16,8 @@ Connect the Faceplate, then open **Settings → Faceplate Jsaux → Display**. T
 
 **Dashboard Artwork** and **Dashboard Weather** show a yellow reminder to configure their information in the **Dashboard** tab. Select the background in **Display**; Dashboard at Home shares its information settings across both backgrounds. Home Artwork uses its saved copy independently of the game.
 
+**Artwork** and **Dashboard Artwork** show a yellow guide in the Decky panel while no current creation is ready. The Faceplate keeps its current image. Choose **Create artwork** to open **Faceplate JSAUX → Artwork**, then prepare and apply a creation. An older transfer receipt does not confirm that new artwork is ready.
+
 **Off** turns off the screen while preserving its saved display. Select another scene to turn it back on. [Artwork](https://github.com/Alyenax/GabeCubeAura/wiki/Faceplate-Artwork), [Dashboards](https://github.com/Alyenax/GabeCubeAura/wiki/Dashboards-and-Clock) and [Steam Players City](https://github.com/Alyenax/GabeCubeAura/wiki/Steam-Players-City) have their own guides.
 
 ## Brightness
