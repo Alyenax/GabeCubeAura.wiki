@@ -39,8 +39,8 @@ Select **Without player count** (**Sans nombre de joueurs**) to use the full wid
 
 | Bottom row content | Information shown |
 | --- | --- |
-| Weather — Next hour | Next-hour weather, temperature and precipitation risk, identified by an umbrella |
-| Weather — Today | Today's weather with morning and afternoon temperatures |
+| Weather ,  Next hour | Next-hour weather, temperature and precipitation risk, identified by an umbrella |
+| Weather ,  Today | Today's weather with morning and afternoon temperatures |
 | Controllers | Connected controller batteries, including P2 when available |
 | Achievement Progress | Achievement progress and its progress bar |
 | Session + Controller | Session duration and P1 battery |

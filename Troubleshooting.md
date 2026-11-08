@@ -4,7 +4,7 @@ Start by checking the installed GabeCubeAura version and the control for the aff
 
 ## GabeCubeAura or its controls are missing
 
-Confirm Decky is running and the ZIP installed successfully. Restart Decky once if the plugin does not appear. If guided setup is unfinished, complete and confirm it to unlock the other controls.
+Confirm Decky is running and the ZIP installed successfully. Restart Decky once if the plugin does not appear. The guide is optional. If an earlier attempt was interrupted, use Restart setup without resetting active settings or media.
 
 Faceplate settings appear only while a supported device is connected. Reconnect it and wait for detection; its saved preferences are retained.
 
@@ -56,7 +56,7 @@ Steam measurements refresh more often than the displayed City. After its initial
 
 ## Voice or screensaver settings are elsewhere
 
-Use **DVA** for voice, microphone and assistant choices. Use a compatible **[DAS](https://github.com/Alyenax/Decky-Animated-Screensaver)** version for animated screensavers and collections. See [Integrations](https://github.com/Alyenax/GabeCubeAura/wiki/Integrations).
+Use **Decky Vocal Assistant** for voice, microphone and assistant choices. Use a compatible **[Decky Animated Screensaver](https://github.com/Alyenax/Decky-Animated-Screensaver)** version for animated screensavers and collections. See [Integrations](https://github.com/Alyenax/GabeCubeAura/wiki/Integrations).
 
 ## An update failed
 
@@ -80,3 +80,26 @@ Direct switching between Dashboard Weather and Dashboard Artwork is supported in
 Open **Settings → Advanced → Diagnostics → Export a local diagnostic**. The result shows the exact saved path; on a standard installation it is `Documents/GabeCubeAura-diagnostic.json`. For Screen Sync problems, enable **Capture diagnostics · 5 minutes** before reproducing, then export. These temporary details expire automatically.
 
 The report is redacted and stays local. Review it and share it deliberately with your reproduction steps and versions. Configuration JSON and artwork ZIP exports contain different data and are not required for an ordinary bug report.
+
+
+## Setup reports a Python exception or an old interrupted attempt
+
+An interrupted guide does not block normal displays, controls or updates in 1.6.0. Use **Restart setup** to begin the guide again without resetting active settings or media. An old warning about an unexpected file owner or type (`draft_unsafe`) does not require deleting files, changing permissions or performing a factory reset. GCA archives the old attempt when possible and can keep guide progress in memory for the current session when storage is unusable. That unsaved progress may be lost after a GCA restart.
+
+The latest fix also keeps an old interrupted guide from being replayed over the active settings at startup. If the same error persists in a build containing them, export one local diagnostic and include the installed version and the action that triggered it.
+
+## The game-menu artwork entry is missing
+
+The entry is available only while GCA detects a Faceplate. Without one, the normal Steam menu is kept. If the device is present but a Steam update changes the menu hook, use **Settings → Faceplate Jsaux → Artwork → Customize a game** as the fallback and include the Steam/Decky versions in your report.
+
+## Steam’s bars cover a heading or the last button
+
+The layout keeps the game-menu artwork editor and guided setup between Steam’s top and bottom bars, with their content scrolling inside. If a control is still obscured, include a screenshot, the affected page, screen resolution and Steam/Decky/GCA versions with your local diagnostic.
+
+## A standalone clock rewinds or appears late
+
+Check the selected model, Home/game context, **Clock transfer mode** and Faceplate control state. Conservative and Fixed minute use different packet schedules; see [Clocks](https://github.com/Alyenax/GabeCubeAura/wiki/Clocks). Note the displayed time before and after a replacement. A USB acknowledgement does not establish uninterrupted visible playback.
+
+## Weather is stale after sleep
+
+The shorter request-retry window helps failed fetches, but does not establish a fix for every stale cache after system sleep. Export a diagnostic soon after waking while the stale state is visible and report roughly how long the machine was asleep. Include the installed version, the expected weather and what remains visible.

@@ -2,7 +2,7 @@
 
 Open **Settings → Updates** to check for a new version, review its changes and install it. Opening the page does not download or install an update by itself.
 
-**Current public version: 1.5.0.** Read [what’s new in 1.5.0](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.5.0); the controls below describe that version.
+**Current stable: 1.6.0.** Read [what’s new](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.6.0).
 
 ## Update manually
 
@@ -36,3 +36,6 @@ Updates preserve saved settings and prepared artwork. The downloaded package is 
 Open **Return to the previous version**. If a local backup is available, use **Verify backup**, read the confirmation and restore it. The page says when no backup exists.
 
 Restoring a version also restores its saved settings and artwork selections. Changes made after that backup may no longer be selected. If an update fails, follow the message on screen or see [Troubleshooting](https://github.com/Alyenax/GabeCubeAura/wiki/Troubleshooting); resetting all content should not be the first step.
+
+
+Setup completion is not required to open Updates. If the guide has an old recovery warning, update access remains available. Restarting the guide keeps active settings and can proceed even when the old attempt cannot be archived. A guide restart and a rollback are different operations; see [First-time setup](https://github.com/Alyenax/GabeCubeAura/wiki/First-Setup) before resetting data.

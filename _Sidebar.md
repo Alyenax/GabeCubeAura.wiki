@@ -2,9 +2,9 @@
 
 [Home](https://github.com/Alyenax/GabeCubeAura/wiki) · [Support on Ko-fi](https://ko-fi.com/alyenax)
 
-**Version 1.5.0**
+**Version 1.6.0**
 
-- [What’s new in 1.5.0](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.5.0)
+- [What’s new in 1.6.0](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.6.0)
 - [Licensing and reuse](https://github.com/Alyenax/GabeCubeAura/wiki/Licensing)
 - [Faceplate artwork inventory](https://github.com/Alyenax/GabeCubeAura/wiki/Faceplate-Artwork-Inventory)
 
@@ -29,6 +29,9 @@
 
 - [JSAUX Faceplate: connection, displays and power](https://github.com/Alyenax/GabeCubeAura/wiki/Faceplate)
 - [Faceplate artwork and Pixel Studio](https://github.com/Alyenax/GabeCubeAura/wiki/Faceplate-Artwork)
+- [Clock faces and colour gallery](https://github.com/Alyenax/GabeCubeAura/wiki/Clocks)
+- [Prepared Home library](https://github.com/Alyenax/GabeCubeAura/wiki/Home-Library)
+- [Faceplate Priority](https://github.com/Alyenax/GabeCubeAura/wiki/Faceplate-Priority)
 - [Dashboards and the optional clock](https://github.com/Alyenax/GabeCubeAura/wiki/Dashboards-and-Clock)
 - [Steam Players City](https://github.com/Alyenax/GabeCubeAura/wiki/Steam-Players-City)
 - [Screensavers and collections](https://github.com/Alyenax/GabeCubeAura/wiki/Screensavers-and-Collections)
@@ -42,4 +45,3 @@
 - [Troubleshooting](https://github.com/Alyenax/GabeCubeAura/wiki/Troubleshooting)
 - [Contributing, credits and support](https://github.com/Alyenax/GabeCubeAura/wiki/Contributing-and-Credits)
 - [About the previews](https://github.com/Alyenax/GabeCubeAura/wiki/Media-and-Evidence)
-

@@ -1,8 +1,9 @@
 # First-time setup
 
-Open GabeCubeAura in Decky's quick-access menu and select the setup shortcut. Complete and confirm the guide to unlock the other quick controls.
+Open GabeCubeAura in Decky's quick-access menu and select the setup shortcut. The guide is optional: quick controls, Settings and updates remain available before it is complete. Apply guided choices only when you are ready.
 
-**Continue**, **Back** and the final confirmation stay above Steam’s bottom bar. The setup content scrolls independently.
+The guide reserves space below Steam’s top bar and above its bottom bar. The title, **Restart setup**, **Continue**, **Back** and the final confirmation remain reachable; the content scrolls within that space.
+
 
 ## Upgrading from 1.4.0
 
@@ -38,9 +39,9 @@ A personal SteamGridDB key is optional and used for online artwork browsing. Loc
 
 ## 5. Review and confirm
 
-Read the summary, then confirm to save the configuration and apply Faceplate choices. Until confirmation, the active configuration is preserved. The guide saves progress so you can resume if setup is interrupted.
+Read the summary, then confirm to save the configuration and apply Faceplate choices. Until confirmation, the active configuration is preserved. The guide normally saves progress so you can resume if setup is interrupted. If that progress file cannot be used, you can continue for the current session; unsaved progress may be lost when GCA restarts.
 
-To revisit the guide, open **Settings → Advanced → General → Guided setup**. First startup and settings reset require setup and final confirmation, even when initial calibration or saved artwork is present. Saved artwork does not count as a completed Faceplate setup. Voice assistant setup belongs to the separate voice plugin, not this guide; see [Integrations](https://github.com/Alyenax/GabeCubeAura/wiki/Integrations).
+To revisit the guide, open **Settings → Advanced → General → Guided setup**. The guide stays optional on first startup and after a settings reset. You can leave it at any time and use the normal controls. Final confirmation is required only to apply the choices made inside the guide; opening or restarting it does not replace your active configuration. Voice assistant setup belongs to the separate voice plugin, not this guide; see [Integrations](https://github.com/Alyenax/GabeCubeAura/wiki/Integrations).
 
 <!-- extended-media -->
 ## More animated examples
@@ -48,3 +49,12 @@ To revisit the guide, open **Settings → Advanced → General → Guided setup*
 ### Immersive setup preview
 
 ![The ten-second Immersive setup preview.](https://raw.githubusercontent.com/Alyenax/GabeCubeAura/main/docs/media/public/strip-setup-preview.gif)
+
+
+## Restart an interrupted guide
+
+Use **Restart setup**, which stays visible above the scrolling content and is highlighted on errors. It returns to the first step while keeping active settings, service keys, Home/game routes and prepared media.
+
+GCA archives the old attempt when possible. An unexpected file owner or type, invalid contents, or an unavailable archive does not make that archive a condition for restarting. Unusable progress storage falls back to the current session; this does not require deleting files or changing their permissions.
+
+**Keep my settings and resume** also retains the current configuration. Old guide records are archived when possible and are not replayed over saved settings at startup. Close the guide at any time to keep using normal controls. A saved setup warning does not reserve the display.

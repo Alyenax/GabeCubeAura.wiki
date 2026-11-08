@@ -55,3 +55,8 @@ Thermal protection stays active with every choice. If Steam takes the bar back u
 ## If the Faceplate is disconnected
 
 An in-game Faceplate extension falls back to the current game's Artwork colours after the device is detected as unavailable. At Home, or if no current-game Artwork palette is available, GCA returns the bar to Steam. The saved extension and Faceplate routes remain intact and resume when their source returns. Off, Steam control, system protection and priority alerts still take precedence. See [Faceplate extension](https://github.com/Alyenax/GabeCubeAura/wiki/Light-Bar#faceplate-extension-and-disconnection).
+
+
+## Faceplate ownership
+
+The Faceplate has its own [Priority controls](https://github.com/Alyenax/GabeCubeAura/wiki/Faceplate-Priority): Automatic, GCA Priority or Other app. These are independent of native Steam light-bar ownership. The GCA Priority mode can allow temporary presentations from Decky Animated Screensaver and Decky Vocal Assistant.

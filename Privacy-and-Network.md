@@ -37,3 +37,10 @@ The Faceplate brightness setting is separate from the native bar. Pay attention 
 **Settings → Advanced → Diagnostics → Export a local diagnostic** creates a redacted report on this machine. Nothing is uploaded automatically and no private connection is required. For capture failures, enable **Capture diagnostics · 5 minutes**, reproduce the problem, then export; the extra detail expires automatically. Review a report before choosing to share it.
 
 Configuration JSON and creation ZIP exports are separate backups, not support reports. A configuration can include your chosen city and other personal choices; a creation ZIP includes prepared artwork. Neither export completes setup or applies new defaults. API credentials are excluded. See [Backups and reset](https://github.com/Alyenax/GabeCubeAura/wiki/Backup-Reset-and-Uninstall).
+
+
+## Standard clocks and local support exports
+
+The nine standard clock faces are rendered locally from the machine’s time and the selected palette/date format. They do not need a SteamGridDB key or an online clock service.
+
+Diagnostics remain local. Review the exported report before sharing it for support; no private GitHub connection is required.

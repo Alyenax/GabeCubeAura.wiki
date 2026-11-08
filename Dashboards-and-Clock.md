@@ -22,8 +22,8 @@ For each context, choose whether to show the weather notch and bottom row. The w
 
 | Bottom-row choice | Where it is available |
 | --- | --- |
-| Weather — Next hour | Home and in game |
-| Weather — Today | Home and in game |
+| Weather ,  Next hour | Home and in game |
+| Weather ,  Today | Home and in game |
 | Controllers | Home and in game; both connected players where available |
 | Achievement Progress | In game |
 | Session + Controller | In game; P1 in the combination |
@@ -43,7 +43,15 @@ Steam session, playtime and achievements depend on local Steam information and a
 
 *Illustrative readings. Clock-free layouts are the default.*
 
-## Add a clock only if wanted
+## Standalone clock faces
+
+The new **Clock** display fills the matrix with one of nine standard designs. It is available at Home and in games, with independent palettes and time formats. Browse the [visual clock gallery](https://github.com/Alyenax/GabeCubeAura/wiki/Clocks).
+
+![The nine standalone GCA clock designs: analog at 12:12 and digital at 12:15](https://raw.githubusercontent.com/Alyenax/GabeCubeAura/main/docs/media/public/v1.6.0/clocks-overview.png)
+
+The standalone Clock, optional Dashboard clock below and firmware Native Clock are separate choices. Dashboard Economy refresh does not choose the standalone clock’s transfer mode.
+
+## Add a Dashboard clock only if wanted
 
 The Home Dashboard clock is **off by default**. In **Dashboard at Home**, enable **Home Dashboard Clock** to opt in. Choose 24-hour or 12-hour format. If no weather notch is shown, clock position can be left, centre or right. When both are enabled, the notch uses its supported fixed layout.
 

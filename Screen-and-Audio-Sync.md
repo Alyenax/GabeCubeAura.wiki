@@ -47,3 +47,8 @@ The inset enlarges the same light-bar colours to make their changing width easie
 ### Ten Audio Sync patterns
 
 ![Ten Audio Sync patterns driven by the same illustrative audio signal. Silent preview.](https://raw.githubusercontent.com/Alyenax/GabeCubeAura/main/docs/media/public/strip-audio-patterns.gif)
+
+
+## Runtime refinements in 1.6.0
+
+Audio analysis reuses its FFT and window tables and avoids rebuilding unchanged palettes. Screen Sync performs slow source-registry checks away from incoming-frame handling. The native LED read path reuses bounded sessions while reading fresh values and closes them at handoff or recovery. These reduce repeated work without changing the selected patterns or promising a particular game FPS result.

@@ -6,6 +6,16 @@ Pixel Studio is the native Decky artwork workflow inside GabeCubeAura. It prepar
 
 *Illustrated example on the Steam Machine model.*
 
+## Start from a game’s menu
+
+With a Faceplate connected, open the game’s Steam library menu and choose **JSAUX Faceplate artwork…**. The editor opens for that game. With GCA in French, the entry is **Illustration JSAUX Faceplate…**. The entry stays hidden without current device detection.
+
+**Settings → Faceplate Jsaux → Artwork** lists customized games. Choose **Customize a game** for another installed title, **Edit artwork** to revisit a choice, or **Use default** to remove that game’s custom selection/layout after confirmation. Prepared files, other games and Home remain intact. The editor uses Steam’s native return navigation, without an extra Back bar. Its game-summary card follows the same width as the other controls, including long game titles.
+
+The layout reserves space for Steam’s top and bottom bars, with scrolling inside the editor so the heading and final controls remain reachable.
+
+Artwork layout choices are saved for the selected game. Opening its editor or menu does not download a new image or transfer content to the panel.
+
 ## Choose a source
 
 Open **Settings → Faceplate Jsaux → Artwork** and select an installed game. Online browsing can show static and animated artwork from SteamGridDB using your personal key. Local Steam sources remain useful when available.
@@ -65,6 +75,9 @@ GabeCubeAura 1.5.0 supports switching directly between **Dashboard Weather** and
 
 ## Home artwork
 
-No Home artwork is preloaded. Prepare a creation and explicitly assign it to Home to use your own background. Upgrading keeps existing artwork and assignments. General setup and Faceplate confirmation are still required.
+No Home artwork is preloaded. Prepare a creation and explicitly assign it to Home to use your own background. Upgrading keeps existing artwork and assignments. The general guide is optional. Preparing an image does not apply it: confirm the intended destination explicitly.
 
 Home accepts prepared static or animated creations. Dashboard information follows your Home settings; artwork remains separate from its optional information rows.
+
+
+For automatic rotation of prepared media at Home, see [Home library slideshow](https://github.com/Alyenax/GabeCubeAura/wiki/Home-Library).

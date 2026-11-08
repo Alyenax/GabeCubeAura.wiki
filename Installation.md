@@ -2,7 +2,7 @@
 
 GabeCubeAura is designed for the official Steam Machine's 17-pixel light bar, running SteamOS with Decky Loader. The optional JSAUX Pixel Matrix Faceplate adds a second display. You do not need a Faceplate to use the light-bar features.
 
-Download **GabeCubeAura 1.5.0** from [Releases](https://github.com/Alyenax/GabeCubeAura/releases/tag/v1.5.0). See [what’s new in 1.5.0](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.5.0).
+The current public release is **1.6.0**. Download it from [Releases](https://github.com/Alyenax/GabeCubeAura/releases/latest).
 
 ## What you need
 
@@ -29,7 +29,7 @@ GabeCubeAura is distributed through GitHub Releases and in-plugin updates. Insta
 3. Open Decky's settings. Enable **Developer mode** if the Developer section is hidden.
 4. Open **Developer → Third-Party Plugins → Install Plugin from ZIP File**.
 5. Choose **Browse**, select the downloaded ZIP and wait for installation.
-6. Open GabeCubeAura and complete [first-time setup](https://github.com/Alyenax/GabeCubeAura/wiki/First-Setup). Restart Decky once if the plugin does not appear.
+6. Open GabeCubeAura and optionally use [first-time setup](https://github.com/Alyenax/GabeCubeAura/wiki/First-Setup). Restart Decky once if the plugin does not appear.
 
 ## Already installed?
 

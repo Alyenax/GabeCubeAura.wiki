@@ -1,6 +1,6 @@
 # GabeCubeAura user guide
 
-This guide covers **GabeCubeAura 1.5.0**, available from [Releases](https://github.com/Alyenax/GabeCubeAura/releases/tag/v1.5.0). Read [what's new in this version](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.5.0) and the [component licences](https://github.com/Alyenax/GabeCubeAura/wiki/Licensing).
+This guide covers **GabeCubeAura 1.6.0**, the current stable release. Read [what’s in 1.6.0](https://github.com/Alyenax/GabeCubeAura/wiki/Release-1.6.0) and the [component licences](https://github.com/Alyenax/GabeCubeAura/wiki/Licensing).
 
 GabeCubeAura controls the Steam Machine's light bar using game colours, performance readings, controller batteries, weather and Steam event signals. The optional JSAUX Pixel Matrix Faceplate adds artwork, animations and Dashboard information.
 
@@ -9,9 +9,16 @@ I develop GabeCubeAura as an independent project. You can [support development o
 ## Start here
 
 1. [Install GabeCubeAura](https://github.com/Alyenax/GabeCubeAura/wiki/Installation).
-2. Complete [first-time setup](https://github.com/Alyenax/GabeCubeAura/wiki/First-Setup).
+2. Use the optional [first-time setup](https://github.com/Alyenax/GabeCubeAura/wiki/First-Setup).
 3. Choose a [light-bar display](https://github.com/Alyenax/GabeCubeAura/wiki/Light-Bar).
 4. Add the [optional Faceplate](https://github.com/Alyenax/GabeCubeAura/wiki/Faceplate) when you are ready.
+
+## New in 1.6.0
+
+- [Nine clock faces and six colour palettes](https://github.com/Alyenax/GabeCubeAura/wiki/Clocks), with a visual guide.
+- [Artwork from a game’s menu](https://github.com/Alyenax/GabeCubeAura/wiki/Faceplate-Artwork) and a list of customized games.
+- [Prepared Home library playback](https://github.com/Alyenax/GabeCubeAura/wiki/Home-Library).
+- [Faceplate Priority](https://github.com/Alyenax/GabeCubeAura/wiki/Faceplate-Priority) and an optional, restartable setup guide.
 
 ## Explore the guide
 
