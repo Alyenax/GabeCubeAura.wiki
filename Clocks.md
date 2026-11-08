@@ -89,10 +89,12 @@ Home and in-game palettes are saved separately. The panel’s hardware brightnes
 
 A GCA clock is rendered into finite GIF packets and refreshed on a schedule. Choose **Clock transfer mode** separately for Home and games.
 
+New configurations default to **Fixed minute**, about **60 transfers per hour**, independently for Home and games. Updating or switching between Stable and Beta preserves existing saved modes, including **Conservative** at about **15 transfers per hour**.
+
 | Mode | What changes | Nominal steady-state transfers |
 | --- | --- | --- |
-| Conservative, default | The packet contains successive displayed minutes and renews about every four minutes. | About 15 per hour |
-| Fixed minute | Each packet keeps one time/date, then the following packet advances it. | About 60 per hour |
+| Conservative | The packet contains successive displayed minutes and renews about every four minutes. | About 15 per hour |
+| Fixed minute, default for new configurations | Each packet keeps one time/date, then the following packet advances it. | About 60 per hour |
 
 The first Conservative packet can be shorter to join the next scheduled boundary. Activation, recovery, priority, power state and connection errors can change the count. These figures describe scheduling, not measured flash lifetime. Normal protections remain active.
 

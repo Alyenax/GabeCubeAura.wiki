@@ -6,6 +6,8 @@ GabeCubeAura 1.6.0 adds standalone Faceplate clocks, per-game artwork controls a
 
 Five analog faces and four digital/calendar layouts, six colour palettes, independent Home/game choices, AM/PM options and English/French dates.
 
+New configurations default to **Fixed minute**, about **60 transfers per hour**, independently for Home and games. Updating or switching between Stable and Beta preserves existing saved modes, including **Conservative** at about **15 transfers per hour**.
+
 ![The nine clock faces and six palettes in 1.6.0](https://raw.githubusercontent.com/Alyenax/GabeCubeAura/main/docs/media/public/v1.6.0/clocks-overview.gif)
 
 [Browse the visual clock guide](https://github.com/Alyenax/GabeCubeAura/wiki/Clocks).
